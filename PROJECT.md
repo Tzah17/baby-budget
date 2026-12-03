@@ -82,3 +82,7 @@ Before editing, fetch latest main and read this file + index.html. Both partners
 - Seeded the 100 currently active product rows with suggested timing based on product type; all timing suggestions are editable, not medical mandates. Tasks/packing checklist rows retain null timing.
 - Budget page displays timing chips and a timing filter; item editor exposes purchase timing for products. Item updates sync through existing Realtime.
 - Existing prices, purchased status, gifts, completed status and expense calculations are unchanged.
+
+## Baby hospital bag — 2026-12-03
+- Added dedicated תיק לתינוק tab and home progress card using existing packing rows with category תיק לתינוק. Hospital Bag excludes this category; new baby bag items default to packing and no purchase required.
+- Seeded ten checklist entries from the user-provided image, excluding partner items. Existing Realtime, editor and archive behavior are reused; seeded items have no budget impact.
