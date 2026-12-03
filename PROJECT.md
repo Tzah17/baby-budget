@@ -86,3 +86,7 @@ Before editing, fetch latest main and read this file + index.html. Both partners
 ## Baby hospital bag — 2026-12-03
 - Added dedicated תיק לתינוק tab and home progress card using existing packing rows with category תיק לתינוק. Hospital Bag excludes this category; new baby bag items default to packing and no purchase required.
 - Seeded ten checklist entries from the user-provided image, excluding partner items. Existing Realtime, editor and archive behavior are reused; seeded items have no budget impact.
+
+## Packing purchase status — 2026-12-03
+- Both bag tabs derive purchase status at render time from existing budget rows using explicit packing-ID to budget-ID links (including composite clothing entries and shared postpartum underwear). Existing realtime updates refresh these statuses. TENS uses its own budget-enabled packing row.
+- Purchase status filter distinguishes missing, owned, check and pack. Unmatched household items are marked to check at home; colostrum collectors are unmatched, and Haakaa is an approximate match for milk catcher. No financial or packing-completion fields changed. New packing entries are not automatically linked; explicit mappings need maintenance.
